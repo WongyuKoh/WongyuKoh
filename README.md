@@ -1,4 +1,4 @@
-<img align="right" alt="KWG" width="88" src="profile/kwg.png">
+<img align="right" alt="KWG" width="56" src="profile/kwg.png">
 
 # Wongyu Koh · 고원규
 
@@ -8,37 +8,25 @@ I’m a student at [GIST](https://www.gist.ac.kr/en/main.html) in Gwangju, South
 
 ## Apps I’ve released
 
-<a href="https://wongyukoh.github.io/TabletControl/"><img align="left" width="52" alt="TabletControl" src="profile/tabletcontrol.png"></a>
+<a href="https://github.com/WongyuKoh/TabletControl"><img align="left" width="44" alt="TabletControl source" src="profile/tabletcontrol.png"></a> **[TabletControl](https://wongyukoh.github.io/TabletControl/)** · [Download](https://github.com/WongyuKoh/TabletControl/releases/latest)<br>Control a Mac or Windows PC from your tablet and draw on a shared screen.
 
-**[TabletControl](https://wongyukoh.github.io/TabletControl/)** &nbsp; [Download](https://github.com/WongyuKoh/TabletControl/releases/latest) · [Source](https://github.com/WongyuKoh/TabletControl)<br>Control a Mac or PC from a tablet and draw feedback directly on a shared screen.
+<a href="https://github.com/WongyuKoh/KIVO/blob/main/docs/assets/kivo-android-demo.gif"><img align="left" width="44" alt="KIVO demo" src="profile/kivo.png"></a> **[KIVO](https://github.com/WongyuKoh/KIVO)** · [Download](https://github.com/WongyuKoh/KIVO/releases/latest)<br>Ask GPT about selected notes from your Markdown folders and Notion pages.
 
-<br clear="left">
-
-<a href="https://github.com/WongyuKoh/KIVO"><img align="left" width="52" alt="KIVO" src="profile/kivo.png"></a>
-
-**[KIVO](https://github.com/WongyuKoh/KIVO)** &nbsp; [Download](https://github.com/WongyuKoh/KIVO/releases/latest) · [Demo](https://github.com/WongyuKoh/KIVO/blob/main/docs/assets/kivo-android-demo.gif)<br>Ask GPT about selected notes from your Markdown folders and Notion pages.
-
-<br clear="left">
-
-<a href="https://github.com/WongyuKoh/Mac-Status"><img align="left" width="52" alt="Mac Status" src="profile/mac-status.png"></a>
-
-**[Mac Status](https://github.com/WongyuKoh/Mac-Status)** &nbsp; [Download](https://github.com/WongyuKoh/Mac-Status/releases/latest) · [Screenshot](https://github.com/WongyuKoh/Mac-Status/blob/main/docs/images/dashboard.png)<br>See Codex and Claude usage, coding hours and Mac health in the menu bar.
-
-<br clear="left">
+<a href="https://github.com/WongyuKoh/Mac-Status/blob/main/docs/images/dashboard.png"><img align="left" width="44" alt="Mac Status screenshot" src="profile/mac-status.png"></a> **[Mac Status](https://github.com/WongyuKoh/Mac-Status)** · [Download](https://github.com/WongyuKoh/Mac-Status/releases/latest)<br>Check Codex and Claude usage, coding time and system stats in the macOS menu bar.
 
 ## Services & team projects
 
 | Project | What I worked on |
 | :--- | :--- |
-| **[Ziggle · 지글](https://ziggle.gistory.me/)** | Added [AI summaries](https://github.com/gsainfoteam/ziggle-flutter/pull/708) to the Flutter app so students can skim long notices and [open the original](https://github.com/gsainfoteam/ziggle-flutter/pull/706). |
-| **[GIST Chatbot](https://pub.dev/packages/gist_chatbot_flutter)** | Added [live search progress and source links](https://github.com/gsainfoteam/chatbot-package/pull/6) to the Flutter package and integrated it into Ziggle. |
+| **[Ziggle<br>지글](https://ziggle.gistory.me/)** | Added [AI summaries](https://github.com/gsainfoteam/ziggle-flutter/pull/708) to the Flutter app so students can skim long notices and [open the original](https://github.com/gsainfoteam/ziggle-flutter/pull/706). |
+| **[GIST<br>Chatbot](https://pub.dev/packages/gist_chatbot_flutter)** | Added [live search progress and source links](https://github.com/gsainfoteam/chatbot-package/pull/6) to the Flutter package and integrated it into Ziggle. |
 | **[KimpTrack](https://github.com/doldolgo/marketlens-be)** | Led team 돌돌고 in AI·SW Maestro’s 17th cohort (2026). Built a FastAPI service to compare prices across Korean and global exchanges. |
 
 <details>
 <summary>Past projects · 2023–2026</summary>
 
 - **Autonomous vehicle** · June 2024 – February 2026
-- **[UNHO MathGame](https://github.com/WongyuKoh/MATH-GAME)** (2023–2025) · Built math games and progress reports for students and classes.
+- **[UNHO MathGame](https://github.com/WongyuKoh/MATH-GAME)** (2024–2025) · Built math games and progress reports for students and classes.
 - **[SMOOTH](https://github.com/WongyuKoh/SMOOTH)** (2024) · Built a browser extension prototype that flags and rephrases harmful language in news articles.
 - **Medicine Safe Dose** (2023) · Prototyped a web app that identifies pills from photos and reads the results aloud.
 
