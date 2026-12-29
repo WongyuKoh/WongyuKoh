@@ -1,10 +1,10 @@
 <img width="100%" alt="KWG" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,55:11605E,100:36E8B8&amp;height=150&amp;section=header&amp;text=KWG&amp;fontSize=56&amp;fontColor=FFFFFF&amp;fontAlignY=34">
 
-# 👋 Wongyu Koh · 고원규
+# Wongyu Koh · 고원규
 
-I’m a student at [GIST](https://www.gist.ac.kr/en/main.html) in Gwangju, South Korea. I work on [Ziggle](https://ziggle.gistory.me/), our campus notice app, with [GSA InfoTeam](https://github.com/gsainfoteam) and build web interfaces at [AunionAI](https://www.linkedin.com/company/aunionai/).
+👋 I’m a student at [GIST](https://www.gist.ac.kr/en/main.html) in Gwangju, South Korea. I work on [Ziggle](https://ziggle.gistory.me/), our campus notice app, with [GSA InfoTeam](https://github.com/gsainfoteam) and build web interfaces at [AunionAI](https://www.linkedin.com/company/aunionai/).
 
-[AI·SW Maestro](https://www.swmaestro.org/) 17기 &nbsp;·&nbsp; [KAIST IP-CEO](https://ipceo.kaist.ac.kr/) 12기 수료
+[AI·SW Maestro](https://www.swmaestro.org/) 17기 · [KAIST IP-CEO](https://ipceo.kaist.ac.kr/) 12기
 
 <p>
   <a href="https://www.linkedin.com/in/원규-고-7b92a9393/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat"></a>
@@ -120,7 +120,7 @@ I’m a student at [GIST](https://www.gist.ac.kr/en/main.html) in Gwangju, South
 
 <p align="center">
   <a href="https://github.com/bnbong/codemaru"><img width="526" align="middle" alt="CodeMaru · WongyuKoh on GitHub and joseph0528 on BOJ" src="https://codemaru.bnbong.com/api/card.svg?github=WongyuKoh&amp;boj=joseph0528"></a>
-  <a href="https://github.com/stats-organization/github-stats-extended"><img width="230" align="middle" alt="Most used languages in public repositories" src="https://github-stats-extended.vercel.app/api/top-langs?username=WongyuKoh&amp;layout=donut&amp;langs_count=10&amp;theme=github_dark&amp;title_color=50E3C1&amp;border_color=30363D"></a>
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=WongyuKoh&amp;layout=donut&amp;langs_count=10&amp;theme=github_dark&amp;title_color=50E3C1&amp;border_color=30363D"><img width="230" align="middle" alt="Most used languages in public repositories" src="https://github-stats-extended.vercel.app/api/top-langs?username=WongyuKoh&amp;layout=donut&amp;langs_count=10&amp;theme=github_dark&amp;title_color=50E3C1&amp;border_color=30363D"></a>
 </p>
 
 <p align="center">
